@@ -1,4 +1,4 @@
-world = [[],[]]
+world = [[],[],[]]
 
 def add_object(o, depth=0):
     # 수정: world 리스트의 'depth' 인덱스에 있는 리스트(레이어)에 객체를 추가합니다.
